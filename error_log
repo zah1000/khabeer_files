@@ -1,0 +1,1 @@
+[24-Feb-2025 08:00:53 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Admin\LessonSectionController::store() in /home1/hbjwzomy/khabeer_files/app/Http/Controllers/Admin/LessonSectionController.php on line 59

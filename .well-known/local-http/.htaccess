@@ -1,0 +1,5 @@
+
+<Files "cae07bff3ba63282802781710b803a5a">
+   Header set Access-Control-Allow-Origin "https://tools.paste.im"
+   Header set Access-Control-Allow-Methods: "GET"
+</Files>

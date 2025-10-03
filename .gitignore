@@ -1,0 +1,27 @@
+# Laravel & PHP
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.idea
+/.vscode
+/.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+.env
+.env.*.php
+.env.php
+
+# Node / Vue
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnpm-debug.log
+/.nuxt
+/.cache
+/dist
+/build
+
+# OS generated files
+.DS_Store
+Thumbs.db
