@@ -411,7 +411,7 @@ const showModal = (index) => {
 onMounted(() => {
   selectedCourse.value = window.COURSE_ID;
   fetchBooks();
-  //loadAllQuestionsForCourse(selectedCourse.value);
+  loadAllQuestionsForCourse(selectedCourse.value);
 });
 
 watch(books, (newBooks) => {
